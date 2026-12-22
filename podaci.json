@@ -1,12 +1,12 @@
 {
-  "updated": "22.12.2026 18:32",
+  "updated": "22.12.2026 19:33",
   "dealers": {
     "ah5": [
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 68970,
-        "buy": 63490,
+        "sell": 68958,
+        "buy": 63533,
         "stale": false,
         "unavailable": false
       },
@@ -21,8 +21,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 69490,
-        "buy": 66028,
+        "sell": 69373,
+        "buy": 65919,
         "stale": false,
         "unavailable": false
       },
@@ -40,8 +40,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 133852,
-        "buy": 126980,
+        "sell": 133830,
+        "buy": 127067,
         "stale": false,
         "unavailable": false
       },
@@ -56,8 +56,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 129389,
-        "buy": 129389,
+        "sell": 129175,
+        "buy": 129175,
         "stale": false,
         "unavailable": false
       },
@@ -75,8 +75,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 412123,
-        "buy": 394952,
+        "sell": 412055,
+        "buy": 395223,
         "stale": false,
         "unavailable": false
       },
@@ -91,8 +91,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 399672,
-        "buy": 399672,
+        "sell": 399010,
+        "buy": 399010,
         "stale": false,
         "unavailable": false
       },
@@ -110,8 +110,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 6756,
-        "buy": 4523,
+        "sell": 6759,
+        "buy": 4531,
         "stale": false,
         "unavailable": false
       },
@@ -127,8 +127,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 6756,
-        "buy": 4851,
+        "sell": 6737,
+        "buy": 4842,
         "stale": false,
         "unavailable": false
       },
@@ -167,18 +167,24 @@
     }
   },
   "spot": {
-    "xau": 3587.71,
-    "xag": 41.08,
+    "xau": 3590.56,
+    "xag": 41.17,
     "eurUsd": 1.0699,
     "eurRsd": 117.8,
     "usdRsd": 110.1
   },
   "news": [
     {
-      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
+      "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2pvVEVjYUlybVJ5VlpkNTA3elYzaUpHLWc4YjB2WFhVSE5yeDFvbENiUEYtQ180WmdEWkNGS05NQk1sb3dFaER4eFJLZHN6UE9vRjRtdkJraXkwbUdNLW5ZWnc3VmJYMGFzOWVZYmVzclhsS0xvU25OSWFsQTlyTlk0VjZFcVpxUGhKVm9mLXhRR2MyVlUxZTV4WVZkS3g0bkpmcjhabTJaeEFsSWxELTNUR2oxdw?oc=5",
+      "time": "13:30"
+    },
+    {
+      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
-      "time": "10:50"
+      "time": "16:51"
     },
     {
       "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
@@ -203,12 +209,6 @@
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1hRTXlLTjQzSC1uM25ITTIzWHhHWjdodWNmbk5aUzk2ZTRPRHFXV3RBczdaamlJQlczU1RRX0o2LThGd0dUa2FtNHBCMU9HaWJEWmY0NnV1SGxrQUEyY3VnbHNlRXBnZm5fcnR6LVVNTHF3YkExVW9aWFNoM1dPN1JNdG1QUGlQcXhpREF1V1k3WktfTEMwZDcwTjhaNS0yaXppY0Z1WDAyR29PaGhYR3hyUQ?oc=5",
       "time": "17:36"
-    },
-    {
-      "title": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc25Vc3NxUU5lZkRKYVRkTzdYaVhrRTdORVFCRWp1VWRLS2RtN21EV01qWF9ad2lwS0hMTDl1QlRnUGlCV093R0ZZOFU2UmJLcEdxbHN6b3RuUzlQTWlHcUNCdnFxQzZJRWluTGQyNHVNeG40b1dqZ3JnUHVUcVFvYWFrZE0ycjdza25XbW5HS2ZYUmlvWTBZd1gyVTVWVWkxVHZwSlJYSzZDSjBBN2R2aDQxdGpMYS1WdjMxWW93?oc=5",
-      "time": "18:20"
     }
   ],
   "history": {
@@ -477,6 +477,11 @@
         "ts": "2026-12-22T18:00",
         "xau": 3587.71,
         "xag": 41.08
+      },
+      {
+        "ts": "2026-12-22T19:00",
+        "xau": 3590.56,
+        "xag": 41.17
       }
     ],
     "daily": [
@@ -502,8 +507,8 @@
       },
       {
         "date": "2026-12-22",
-        "xau": 3587.71,
-        "xag": 41.08
+        "xau": 3590.56,
+        "xag": 41.17
       }
     ]
   }
