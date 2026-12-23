@@ -1,28 +1,28 @@
 {
-  "updated": "23.12.2026 10:40",
+  "updated": "23.12.2026 11:38",
   "dealers": {
     "ah5": [
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 69325,
-        "buy": 63893,
+        "sell": 69331,
+        "buy": 63904,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 69465,
-        "buy": 64538,
+        "sell": 69467,
+        "buy": 64539,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 69777,
-        "buy": 66299,
+        "sell": 69802,
+        "buy": 66329,
         "stale": false,
         "unavailable": false
       },
@@ -40,24 +40,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 134564,
-        "buy": 127786,
+        "sell": 134575,
+        "buy": 127809,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 135735,
-        "buy": 127798,
+        "sell": 135738,
+        "buy": 127800,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 129919,
-        "buy": 129919,
+        "sell": 129977,
+        "buy": 129977,
         "stale": false,
         "unavailable": false
       },
@@ -75,24 +75,24 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 414338,
-        "buy": 397459,
+        "sell": 414373,
+        "buy": 397530,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "zs",
         "name": "Zlatni Standard",
-        "sell": 416975,
-        "buy": 396700,
+        "sell": 416985,
+        "buy": 396707,
         "stale": false,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 401310,
-        "buy": 401310,
+        "sell": 401489,
+        "buy": 401489,
         "stale": false,
         "unavailable": false
       },
@@ -110,8 +110,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 6792,
-        "buy": 4562,
+        "sell": 6787,
+        "buy": 4560,
         "stale": false,
         "unavailable": false
       },
@@ -127,8 +127,8 @@
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 6790,
-        "buy": 4878,
+        "sell": 6791,
+        "buy": 4877,
         "stale": false,
         "unavailable": false
       },
@@ -167,8 +167,8 @@
     }
   },
   "spot": {
-    "xau": 3607.25,
-    "xag": 41.41,
+    "xau": 3605.78,
+    "xag": 41.37,
     "eurUsd": 1.0702,
     "eurRsd": 117.79,
     "usdRsd": 110.06
@@ -178,7 +178,7 @@
       "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
-      "time": "03:36"
+      "time": "09:22"
     },
     {
       "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
@@ -507,6 +507,11 @@
         "ts": "2026-12-23T10:00",
         "xau": 3607.25,
         "xag": 41.41
+      },
+      {
+        "ts": "2026-12-23T11:00",
+        "xau": 3605.78,
+        "xag": 41.37
       }
     ],
     "daily": [
@@ -537,8 +542,8 @@
       },
       {
         "date": "2026-12-23",
-        "xau": 3607.25,
-        "xag": 41.41
+        "xau": 3605.78,
+        "xag": 41.37
       }
     ]
   }
