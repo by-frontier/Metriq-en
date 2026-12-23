@@ -1,12 +1,12 @@
 {
-  "updated": "23.12.2026 18:34",
+  "updated": "23.12.2026 19:34",
   "dealers": {
     "ah5": [
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 69348,
-        "buy": 63879,
+        "sell": 69350,
+        "buy": 63907,
         "stale": false,
         "unavailable": false
       },
@@ -15,14 +15,14 @@
         "name": "Zlatni Standard",
         "sell": 69476,
         "buy": 64547,
-        "stale": false,
+        "stale": true,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 69754,
-        "buy": 66254,
+        "sell": 69821,
+        "buy": 66346,
         "stale": false,
         "unavailable": false
       },
@@ -40,8 +40,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 134610,
-        "buy": 127757,
+        "sell": 134613,
+        "buy": 127814,
         "stale": false,
         "unavailable": false
       },
@@ -50,14 +50,14 @@
         "name": "Zlatni Standard",
         "sell": 135756,
         "buy": 127815,
-        "stale": false,
+        "stale": true,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 129832,
-        "buy": 129832,
+        "sell": 130012,
+        "buy": 130012,
         "stale": false,
         "unavailable": false
       },
@@ -75,8 +75,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 414481,
-        "buy": 397369,
+        "sell": 414489,
+        "buy": 397547,
         "stale": false,
         "unavailable": false
       },
@@ -85,14 +85,14 @@
         "name": "Zlatni Standard",
         "sell": 417039,
         "buy": 396754,
-        "stale": false,
+        "stale": true,
         "unavailable": false
       },
       {
         "id": "tavex",
         "name": "Tavex",
-        "sell": 401038,
-        "buy": 401038,
+        "sell": 401596,
+        "buy": 401596,
         "stale": false,
         "unavailable": false
       },
@@ -110,8 +110,8 @@
       {
         "id": "gaga",
         "name": "Gaga",
-        "sell": 6823,
-        "buy": 4591,
+        "sell": 6821,
+        "buy": 4590,
         "stale": false,
         "unavailable": false
       },
@@ -128,7 +128,7 @@
         "id": "tavex",
         "name": "Tavex",
         "sell": 6842,
-        "buy": 4915,
+        "buy": 4918,
         "stale": false,
         "unavailable": false
       },
@@ -167,8 +167,8 @@
     }
   },
   "spot": {
-    "xau": 3603.1,
-    "xag": 41.6,
+    "xau": 3602.34,
+    "xag": 41.59,
     "eurUsd": 1.0702,
     "eurRsd": 117.79,
     "usdRsd": 110.06
@@ -199,16 +199,16 @@
       "time": "22:02"
     },
     {
-      "title": "‘Give Back the Gold!’ Milei Under Pressure After Argentina Sends Bars to UK",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1hRTXlLTjQzSC1uM25ITTIzWHhHWjdodWNmbk5aUzk2ZTRPRHFXV3RBczdaamlJQlczU1RRX0o2LThGd0dUa2FtNHBCMU9HaWJEWmY0NnV1SGxrQUEyY3VnbHNlRXBnZm5fcnR6LVVNTHF3YkExVW9aWFNoM1dPN1JNdG1QUGlQcXhpREF1V1k3WktfTEMwZDcwTjhaNS0yaXppY0Z1WDAyR29PaGhYR3hyUQ?oc=5",
-      "time": "17:36"
-    },
-    {
       "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices",
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",
       "time": "05:28"
+    },
+    {
+      "title": "Lloyds Named ‘Irrevocable’ Partner for Giant PNG Copper Mine",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZmVycy0xenZJMVhYZVl2NFNJZWNrVndvcnZodmlOTmFrMjEzNGMtT2xiQkpLZk9fbEN2YXRtekw3UTJZU2FqamVTRV9xSWo2SWlqQmpuWVpiYlYyNXQ1RTRveTZXeEVGUG1CX3Frdl84T016dk5oVlA5dW9XSGpBcE1GcFNaZjl4RzhrckRHZTYwaG5QTWUzTzBuYVhiRWV1aS11ZXZWMnl5bHJWQ2c?oc=5",
+      "time": "15:09"
     }
   ],
   "history": {
@@ -547,6 +547,11 @@
         "ts": "2026-12-23T18:00",
         "xau": 3603.1,
         "xag": 41.6
+      },
+      {
+        "ts": "2026-12-23T19:00",
+        "xau": 3602.34,
+        "xag": 41.59
       }
     ],
     "daily": [
@@ -577,8 +582,8 @@
       },
       {
         "date": "2026-12-23",
-        "xau": 3603.1,
-        "xag": 41.6
+        "xau": 3602.34,
+        "xag": 41.59
       }
     ]
   }
